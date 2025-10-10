@@ -58,7 +58,18 @@ for contact in contacts:
     print(f"Email:    {email}")
     print(f"Address:  {address}\n")
     m += 1
+    
 #Print how many inputed contacts were made
 print("=== DIRECTORY SUMMARY ===")
 print(f"Total contacts processed: {len(contacts)}\n")
+
+#Print the format used when printing
+print("=== FORMATTED FOR PRINTING ===")
+for name, phone, email, address in contacts:
+    name_section = name.strip().split()
+    last_name = name_section[-1]
+    first_and_middle_name = " ".join(name_section[:-1])
+    formatted_name = f"{last_name}, {first_and_middle_name}"
+    print(f"{formatted_name:<30} {phone:<20} {email}")
+
 
