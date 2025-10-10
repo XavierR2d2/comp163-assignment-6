@@ -2,3 +2,10 @@
 print("Enter contact information (format:name|phone|email|address)\n")
 print("=== CONTACT DIRECTORY ===\n")
 
+contacts = []
+while True:
+    Contact_input = input("").strip()
+    if Contact_input.lower() == "done":
+        break
+    if not Contact_input:
+        continue
