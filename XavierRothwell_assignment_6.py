@@ -33,4 +33,18 @@ while True:
     else:
         phone = phone.strip()
 
+    #making the email lowercase and stripping the extra space
+    email = email.strip().lower()
+
+    #Properly capitalizating everything and making the state abbreviations all Uppercase
+    address = address.replace(",", "")
+    address_streetname = address.strip().split()
+    for i in range(len(address_streetname)):
+        if len(address_streetname[i]) == 2 and address_streetname[i].isalpha():
+            address_streetname[i] = address_streetname[i].upper()
+        else:
+            address_streetname[i] = address_streetname[i].title()
+    address = " ".join(address_streetname)
+
+    contacts.append((name, phone, email, address))
 
