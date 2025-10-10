@@ -22,4 +22,15 @@ while True:
     for i in range(len(name_section)):
         name_section[i] = name_section[i].title()
     name = " ".join(name_section)
+    
+  #Formatting Phone as (XXX) XXX-XXXX
+    numbers = ""
+    for j in phone:
+        if j.isdigit():
+            numbers += j
+    if len(numbers) == 10:
+        phone = f"({numbers[:3]}) {numbers[3:6]}-{numbers[6:]}"
+    else:
+        phone = phone.strip()
+
 
