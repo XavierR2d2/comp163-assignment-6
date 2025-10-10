@@ -9,3 +9,11 @@ while True:
         break
     if not Contact_input:
         continue
+    #making each section into their own variable
+    sections = Contact_input.split("|")
+
+    name = sections[0]
+    phone = sections[1]
+    email = sections[2]
+    address = sections[3]
+
