@@ -48,3 +48,14 @@ while True:
 
     contacts.append((name, phone, email, address))
 
+#Printing the outputs of the code
+m = 1
+for contact in contacts:
+    name, phone, email, address = contact
+    print(f"CONTACT {m}:")
+    print(f"Name:     {name}")
+    print(f"Phone:    {phone}")
+    print(f"Email:    {email}")
+    print(f"Address:  {address}\n")
+    m += 1
+
