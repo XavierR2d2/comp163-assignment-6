@@ -17,3 +17,9 @@ while True:
     email = sections[2]
     address = sections[3]
 
+ #Making Sure the beginning of each part of the name is Capital
+    name_section = name.strip().split()
+    for i in range(len(name_section)):
+        name_section[i] = name_section[i].title()
+    name = " ".join(name_section)
+
